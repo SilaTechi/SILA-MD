@@ -1,0 +1,7 @@
+{
+  "name": "sila-md-public",
+  "version": "1.0.0",
+  "description": "SILA MD WhatsApp Bot — public bootstrap (core is private)",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" }
+}
