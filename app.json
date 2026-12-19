@@ -1,0 +1,24 @@
+{
+  "name": "SILA MD",
+  "description": "SILA MD WhatsApp Bot — Developed by Sila Tech",
+  "logo": "https://i.ibb.co/bMmWvXvx/silamd.jpg",
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "sila",
+    "md"
+  ],
+  "env": {
+    "SESSION_ID": {
+      "description": "Your WhatsApp session ID (base64 encoded and gzipped creds.json)",
+      "required": true,
+      "value": ""
+    }
+  },
+  "buildcommunitys": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ],
+  "stack": "heroku-24"
+}
