@@ -1,10 +1,8 @@
 /**
  * ═══════════════════════════════════════════════════════════════
  *   SILA MD — WhatsApp Bot
- *   Developed by SILA TECH (siladata2 / SilaTechi)
- *   Owner: Bee Zila — WhatsApp: 255789661031
+ *   Developed & Owned by SILA TECH
  *   Repo: github.com/SilaTechi/SILA-MD
- *   Core served by: api.silaxmd.cv
  *   © 2026 Sila Tech. All rights reserved.
  *   Do not remove this credit.
  * ═══════════════════════════════════════════════════════════════
