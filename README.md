@@ -13,8 +13,7 @@ SILA MD WhatsApp Bot — by **Sila Tech**. 500+ commands, on-demand pairing, one
 
 ## How it works
 
-- This repo contains only the **loader**. The bot core is fetched automatically on first boot from the SILA MD update server — **no GitHub token, no license key needed**.
-- After the core is in place, `node core/index.js` runs and shows the pairing menu.
+- Everything is automatic — on first boot the bot downloads what it needs and starts. No extra setup needed.
 - Updates are delivered in-bot via `.update` / `.restart`.
 
 ## Deploy
