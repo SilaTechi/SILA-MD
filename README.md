@@ -1,15 +1,30 @@
 # SILA MD
 
-SILA MD WhatsApp Bot — public bootstrap.
+SILA MD WhatsApp Bot — by **Sila Tech**. 500+ commands, on-demand pairing, one-click deploy.
 
-This repo contains ONLY the launcher. The full bot core lives in the **private** repo `siladata2/rich2` and is auto-downloaded on first boot using a `GITHUB_TOKEN` env var (with access to the private repo).
+## Quick start
 
-## Setup
-1. Deploy this repo (Pterodactyl/Heroku/Railway).
-2. Set env var `GITHUB_TOKEN` = a GitHub token with read access to `siladata2/rich2`.
-3. Start — `node index.js`:
-   - Downloads the private core tarball → `core/` (first boot only)
-   - Installs nothing extra — runs `node core/index.js`
-4. Pair via the pairing code shown in console.
+| Step | Where |
+|---|---|
+| Deploy (Heroku) | **Deploy to Heroku** button (uses app.json) |
+| Deploy (any panel/VPS) | Clone this repo → `npm install` → `node index.js` |
+| Pair | 8-digit pairing code shown in console |
+| Latest version | `.update` inside the bot |
 
-> Core code updates: replace `core/` or delete it to force re-download.
+## How it works
+
+- This repo contains only the **loader**. The bot core is fetched automatically on first boot from the SILA MD update server — **no GitHub token, no license key needed**.
+- After the core is in place, `node core/index.js` runs and shows the pairing menu.
+- Updates are delivered in-bot via `.update` / `.restart`.
+
+## Deploy
+
+| Platform | How |
+|---|---|
+| Heroku | Template deploy (app.json) |
+| Railway / Replit | Clone & run |
+| Pterodactyl / VPS | `npm install; node index.js` |
+
+## Developer
+
+**Sila Tech** — siladata2 / SilaTechi
